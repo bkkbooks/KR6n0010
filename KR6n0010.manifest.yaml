@@ -1,0 +1,88 @@
+canonical_identifier: bkk:krp/KR6n0010/v1
+canonical_location: https://kanripo.org/bkk/KR6n0010/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 瑜伽論手記
+  identifiers:
+    alt_id:
+    - T85n2802
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2802.xml
+    old_id: T85n2802
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0010_000.yaml, hash: 'sha256:33cf3ee5b5a9be8039cc05ffe57b601b7126dc8661a53586157a03d97a3374ef'}
+  - {seq: 1, filename: KR6n0010_001.yaml, hash: 'sha256:ad0df04ae437d0708c06240d8672d096510905b14a0e080710af191131320872'}
+  - {seq: 2, filename: KR6n0010_002.yaml, hash: 'sha256:ef84174709d4bffaf9d44bada36315ef76e03862d0a8359f05847003b720e36b'}
+  - {seq: 3, filename: KR6n0010_003.yaml, hash: 'sha256:792e6419a0321a5815bb2ef9145e65077b4fbc75be69d94e9f2dc8b31d85b442'}
+  - {seq: 4, filename: KR6n0010_004.yaml, hash: 'sha256:beb7b295bdaae6f3e11d613292473c122440cb13fa0097e3ad27da7d8038b682'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6n0010_001.markers.yaml, hash: 'sha256:15291f0ff6f0760d9d6a731d857d91ed8cc29741c0d0cb886e205b30a915db89'}
+  - {seq: 2, role: markers, filename: assets/KR6n0010_002.markers.yaml, hash: 'sha256:18da0c602bef5b98712b91b6cba8c84ccfcb79f6712e2bda070a5d46f5c611fe'}
+  - {seq: 3, role: markers, filename: assets/KR6n0010_003.markers.yaml, hash: 'sha256:71386c461ef2fd54f013663fd0c5952d3a9fdd1c929bb2f13272973c346b5cb9'}
+  - {seq: 4, role: markers, filename: assets/KR6n0010_004.markers.yaml, hash: 'sha256:9e9ec9cc519c00ab1e55bbe252689ec8407bcf3214903da1aa778fb0ead8bf77'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0010_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3592
+  label: 瑜伽論第三十一手記
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0010_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3093
+  label: 瑜伽論第三十二卷手記
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0010_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 3017
+  label: 瑜伽論第三十三卷手記
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0010_T_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 得果瑜伽處初
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0010_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 3855
+  label: 瑜伽論第三十四卷手記
+  type: juan
+  level: 1
+hash: sha256:0d386ef75e9f435f7816cf5956a90bd19cf47f9894dbc6d256c4d4442469b889
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0010/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 瑜伽論手記
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2802.xml
+    old_id: T85n2802
+hash: sha256:33cf3ee5b5a9be8039cc05ffe57b601b7126dc8661a53586157a03d97a3374ef
