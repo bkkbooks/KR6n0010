@@ -156,19 +156,15 @@ markers:
   - {type: punctuation, offset: 753, content: 。, id: KR6n0010_T_002-bkkpn61}
   - {type: line-break, offset: 761, content: '', id: KR6n0010_T_002-0941a08, ed: T, 'n': 0941a08}
   - {type: indent, offset: 765, content: 　, id: KR6n0010_T_002-bkkind30}
-  - {type: substitution, offset: 766, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 769, content: 。, id: KR6n0010_T_002-bkkpn62}
-  - {type: substitution, offset: 770, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: line-break, offset: 777, content: '', id: KR6n0010_T_002-0941a09, ed: T, 'n': 0941a09}
   - {type: indent, offset: 780, content: 　, id: KR6n0010_T_002-bkkind31}
-  - {type: substitution, offset: 783, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 787, content: 。, id: KR6n0010_T_002-bkkpn63}
   - {type: line-break, offset: 794, content: '', id: KR6n0010_T_002-0941a10, ed: T, 'n': 0941a10}
   - {type: punctuation, offset: 800, content: 。, id: KR6n0010_T_002-bkkpn64}
   - {type: variant, offset: 802, length: 1, content: 因于淑健、黃征整理《敦煌本古佚與疑偽經校注：以大正藏第八十五冊為中心》（南京：鳳凰出版社，2017）第5冊第2611頁。, 大: 固}
   - {type: punctuation, offset: 808, content: 。, id: KR6n0010_T_002-bkkpn65}
   - {type: line-break, offset: 811, content: '', id: KR6n0010_T_002-0941a11, ed: T, 'n': 0941a11}
-  - {type: substitution, offset: 814, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 822, content: 。, id: KR6n0010_T_002-bkkpn66}
   - {type: variant, offset: 826, length: 1, content: 叵于淑健、黃征整理《敦煌本古佚與疑偽經校注：以大正藏第八十五冊為中心》（南京：鳳凰出版社，2017）第5冊第2611頁。, 大: 巨}
   - {type: line-break, offset: 828, content: '', id: KR6n0010_T_002-0941a12, ed: T, 'n': 0941a12}
@@ -185,7 +181,6 @@ markers:
   - {type: variant, offset: 876, length: 2, content: 等者于淑健、黃征整理《敦煌本古佚與疑偽經校注：以大正藏第八十五冊為中心》（南京：鳳凰出版社，2017）第5冊第2611頁。, 大: 者等}
   - {type: punctuation, offset: 878, content: 。, id: KR6n0010_T_002-bkkpn74}
   - {type: line-break, offset: 878, content: '', id: KR6n0010_T_002-0941a15, ed: T, 'n': 0941a15}
-  - {type: substitution, offset: 879, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: indent, offset: 886, content: 　, id: KR6n0010_T_002-bkkind33}
   - {type: punctuation, offset: 893, content: 。, id: KR6n0010_T_002-bkkpn75}
   - {type: line-break, offset: 894, content: '', id: KR6n0010_T_002-0941a16, ed: T, 'n': 0941a16}
@@ -220,7 +215,6 @@ markers:
   - {type: punctuation, offset: 1072, content: 。, id: KR6n0010_T_002-bkkpn88}
   - {type: line-break, offset: 1080, content: '', id: KR6n0010_T_002-0941a27, ed: T, 'n': 0941a27}
   - {type: indent, offset: 1082, content: 　, id: KR6n0010_T_002-bkkind40}
-  - {type: substitution, offset: 1083, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 1091, content: 。, id: KR6n0010_T_002-bkkpn89}
   - {type: line-break, offset: 1097, content: '', id: KR6n0010_T_002-0941a28, ed: T, 'n': 0941a28}
   - {type: indent, offset: 1103, content: 　, id: KR6n0010_T_002-bkkind41}
@@ -245,7 +239,6 @@ markers:
   - {type: line-break, offset: 1175, content: '', id: KR6n0010_T_002-0941b04, ed: T, 'n': 0941b04}
   - {type: punctuation, offset: 1176, content: 。, id: KR6n0010_T_002-bkkpn96}
   - {type: indent, offset: 1181, content: 　, id: KR6n0010_T_002-bkkind48}
-  - {type: substitution, offset: 1183, original: 闇, replacement: 暗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1354}}
   - {type: variant, offset: 1184, length: 2, content: 俱心K15n0570_p0731b20, 大: 光明}
   - {type: punctuation, offset: 1187, content: 。, id: KR6n0010_T_002-bkkpn97}
   - {type: line-break, offset: 1190, content: '', id: KR6n0010_T_002-0941b05, ed: T, 'n': 0941b05}
@@ -343,7 +336,6 @@ markers:
   - {type: line-break, offset: 1657, content: '', id: KR6n0010_T_002-0941c05, ed: T, 'n': 0941c05}
   - {type: punctuation, offset: 1662, content: 。, id: KR6n0010_T_002-bkkpn129}
   - {type: indent, offset: 1669, content: 　, id: KR6n0010_T_002-bkkind76}
-  - {type: substitution, offset: 1670, original: 恒, replacement: 恆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4383}}
   - {type: line-break, offset: 1672, content: '', id: KR6n0010_T_002-0941c06, ed: T, 'n': 0941c06}
   - {type: punctuation, offset: 1673, content: 。, id: KR6n0010_T_002-bkkpn130}
   - {type: indent, offset: 1679, content: 　, id: KR6n0010_T_002-bkkind77}
@@ -402,7 +394,6 @@ markers:
   - {type: line-break, offset: 1946, content: '', id: KR6n0010_T_002-0941c23, ed: T, 'n': 0941c23}
   - {type: indent, offset: 1955, content: 　, id: KR6n0010_T_002-bkkind93}
   - {type: variant, offset: 1956, length: 1, content: 鄔于淑健、黃征整理《敦煌本古佚與疑偽經校注：以大正藏第八十五冊為中心》（南京：鳳凰出版社，2017）第5冊第2613頁。, 大: 耶}
-  - {type: substitution, offset: 1956, original: 鄔, replacement: 塢, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3780}}
   - {type: line-break, offset: 1963, content: '', id: KR6n0010_T_002-0941c24, ed: T, 'n': 0941c24}
   - {type: punctuation, offset: 1965, content: 。, id: KR6n0010_T_002-bkkpn150}
   - {type: indent, offset: 1972, content: 　, id: KR6n0010_T_002-bkkind94}
@@ -440,7 +431,6 @@ markers:
   - {type: line-break, offset: 2126, content: '', id: KR6n0010_T_002-0942a05, ed: T, 'n': 0942a05}
   - {type: indent, offset: 2127, content: 　, id: KR6n0010_T_002-bkkind101}
   - {type: punctuation, offset: 2131, content: 。, id: KR6n0010_T_002-bkkpn164}
-  - {type: substitution, offset: 2134, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
   - {type: indent, offset: 2137, content: 　, id: KR6n0010_T_002-bkkind102}
   - {type: line-break, offset: 2141, content: '', id: KR6n0010_T_002-0942a06, ed: T, 'n': 0942a06}
   - {type: punctuation, offset: 2142, content: 。, id: KR6n0010_T_002-bkkpn165}
@@ -507,7 +497,6 @@ markers:
   - {type: punctuation, offset: 2485, content: 。, id: KR6n0010_T_002-bkkpn190}
   - {type: line-break, offset: 2487, content: '', id: KR6n0010_T_002-0942a27, ed: T, 'n': 0942a27}
   - {type: indent, offset: 2495, content: 　, id: KR6n0010_T_002-bkkind117}
-  - {type: substitution, offset: 2496, original: 恒, replacement: 恆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4383}}
   - {type: punctuation, offset: 2501, content: 。, id: KR6n0010_T_002-bkkpn191}
   - {type: line-break, offset: 2503, content: '', id: KR6n0010_T_002-0942a28, ed: T, 'n': 0942a28}
   - {type: indent, offset: 2509, content: 　, id: KR6n0010_T_002-bkkind118}
@@ -636,4 +625,4 @@ markers:
   - {type: line-break, offset: 3093, content: '', id: KR6n0010_T_002-0942c13, ed: T, 'n': 0942c13}
   - {type: line-break, offset: 3093, content: '', id: KR6n0010_T_002-0942c14, ed: T, 'n': 0942c14}
   back: []
-hash: sha256:18da0c602bef5b98712b91b6cba8c84ccfcb79f6712e2bda070a5d46f5c611fe
+hash: sha256:41d9d44d578bdac0d38b6c599bc6563164b432e9aaa1dd3f0847edb7c34b5ddc
